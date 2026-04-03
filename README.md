@@ -7,11 +7,20 @@ I am a 2nd-year engineering student at **ENISo**, passionate about building reli
 
 ### 🛠 Tech Stack & Tools
 
-- **Languages:** ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-- **Embedded:** ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat&logo=raspberry-pi&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-- **Protocols & Standards:** CAN, UDS, AUTOSAR, V2X, SPI, I2C.
-- **Operating Systems:** ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) (Ubuntu, Debian), FreeRTOS.
-- **Design & Simulation:** Matlab/Simulink, Stateflow, Proteus.
+- **💻 Programming Languages:** ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![VHDL](https://img.shields.io/badge/VHDL-00599C?style=flat)
+
+- **🔧 MCUs & Development Boards:** - **STM32** (ARM Cortex-M4), **Arduino**, **ESP32**, **PIC** (Microchip), **Nexys3** (FPGA).
+
+- **📡 Communication Protocols:** - **Automotive:** CAN, CAN FD, LIN, FlexRay, Ethernet.
+  - **Standard:** UART, SPI, I²C.
+
+- **⚙️ Embedded Systems & RTOS:** - **RTOS:** FreeRTOS.
+  - **AUTOSAR:** MCAL, ECU Abstraction, Service/Application Layers.
+
+- **🛠 IDEs & Engineering Tools:** - ![STM32Cube](https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![MATLAB](https://img.shields.io/badge/Matlab%2FSimulink-ED1C24?style=flat&logo=mathworks&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+  - **ModelSim**, **Proteus** (ISIS + ARES), **KiCad** (PCB Design).
+
+- **🎨 Design & Creative:** - ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat&logo=adobe-illustrator&logoColor=white)
 
 ---
 
