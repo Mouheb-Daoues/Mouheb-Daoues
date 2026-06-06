@@ -47,7 +47,7 @@ I am a 2nd-year engineering student at **ENISo**, passionate about building reli
 ---
 
 ### 📫 Connect with me
-- **LinkedIn:** [linkedin.com/in/votre-profil](www.linkedin.com/in/mouheb-daoues)
+- **LinkedIn:** [linkedin.com/in/mouheb-daoues](www.linkedin.com/in/mouheb-daoues)
 
 ---
 *"The best way to predict the future is to build it."*
