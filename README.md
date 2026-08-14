@@ -19,7 +19,8 @@ I am a 2nd-year engineering student at **ENISo**, passionate about building reli
   - **RTOS:** FreeRTOS.
   - **AUTOSAR:** MCAL, ECU Abstraction, Service/Application Layers.
 
-- **🛠 IDEs & Engineering Tools:** - ![STM32Cube](https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![MATLAB](https://img.shields.io/badge/Matlab%2FSimulink-ED1C24?style=flat&logo=mathworks&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+- **🛠 IDEs & Engineering Tools:**
+  - ![STM32Cube](https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![MATLAB](https://img.shields.io/badge/Matlab%2FSimulink-ED1C24?style=flat&logo=mathworks&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
   - **ModelSim**, **Proteus** (ISIS + ARES), **KiCad** (PCB Design).
 
 - **🎨 Design & Creative:** - ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat&logo=adobe-illustrator&logoColor=white)
