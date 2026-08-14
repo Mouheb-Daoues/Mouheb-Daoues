@@ -1,7 +1,7 @@
-# Hi, I'm Mouheb Daoues 👋
+# Mouheb Daoues 
 
 ### 🚀 Embedded Systems Engineering Student | Automotive Software | Edge AI
-I am a 2nd-year engineering student at **ENISo**, passionate about building reliable and efficient embedded solutions. My focus lies at the intersection of **Real-Time Systems**, **Automotive Protocols**, and **AI for Industry 4.0**.
+I am a 2nd-year engineering student at **ENISo**, passionate about building reliable and efficient embedded solutions. My focus lies at the intersection of **Real-Time Systems**, **Automotive Protocols**, and **AI**.
 
 ---
 
@@ -36,16 +36,9 @@ I am a 2nd-year engineering student at **ENISo**, passionate about building reli
 - **Tools:** Matlab, Simulink, Stateflow.
 - **Focus:** Software Component (SWC) architecture and code generation.
 
-
----
-
-### 📈 GitHub Stats
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=Mouheb-Daoues&show_icons=true&theme=tokyonight" alt="Stats" width="400"/>
-</p>
-
 ---
 
 ### 📫 Connect with me
 - **LinkedIn:** [linkedin.com/in/mouheb-daoues](www.linkedin.com/in/mouheb-daoues)
+- **Mail:** mouhebdaoues@gmail.com
 
