@@ -11,7 +11,8 @@ I am a 2nd-year engineering student at **ENISo**, passionate about building reli
 
 - **🔧 MCUs & Development Boards:** - **STM32** (ARM Cortex-M4), **Arduino**, **ESP32**, **PIC** (Microchip), **Nexys3** (FPGA).
 
-- **📡 Communication Protocols:** - **Automotive:** CAN, CAN FD, LIN, FlexRay, Ethernet.
+- **📡 Communication Protocols:**
+  - **Automotive:** CAN, CAN FD, LIN, FlexRay, Ethernet.
   - **Standard:** UART, SPI, I²C.
 
 - **⚙️ Embedded Systems & RTOS:** - **RTOS:** FreeRTOS.
