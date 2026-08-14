@@ -15,7 +15,8 @@ I am a 2nd-year engineering student at **ENISo**, passionate about building reli
   - **Automotive:** CAN, CAN FD, LIN, FlexRay, Ethernet.
   - **Standard:** UART, SPI, I²C.
 
-- **⚙️ Embedded Systems & RTOS:** - **RTOS:** FreeRTOS.
+- **⚙️ Embedded Systems & RTOS:**
+  - **RTOS:** FreeRTOS.
   - **AUTOSAR:** MCAL, ECU Abstraction, Service/Application Layers.
 
 - **🛠 IDEs & Engineering Tools:** - ![STM32Cube](https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![MATLAB](https://img.shields.io/badge/Matlab%2FSimulink-ED1C24?style=flat&logo=mathworks&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
