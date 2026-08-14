@@ -1,7 +1,7 @@
 # Mouheb Daoues 
 
 ### 🚀 Embedded Systems Engineering Student | Automotive Software | Edge AI
-I am a 2nd-year engineering student at **ENISo**(National Engineering School of Sousse), passionate about building reliable and efficient embedded solutions. My focus lies at the intersection of **Real-Time Systems**, **Automotive Protocols**, and **AI**.
+I am a 2nd-year engineering student at **ENISo** (National Engineering School of Sousse), passionate about building reliable and efficient embedded solutions. My focus lies at the intersection of **Real-Time Systems**, **Automotive SW & Protocols**, and **AI**.
 
 ---
 
